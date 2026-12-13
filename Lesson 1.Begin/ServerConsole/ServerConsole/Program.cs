@@ -66,7 +66,7 @@ try
         } while (client.Available > 0); //поки не прочитаємо усе
         //Ми можемо клієнту надіслати відповідь,
         //по тому сокету, що на надійшов
-        string msg = $"Дякую козак. {DateTime.Now}";
+        string msg = $"Вам 12 балів. Ви крутий - молодець. 👍. {DateTime.Now}";
         buffer = Encoding.UTF8.GetBytes(msg);
         client.Send(buffer); //надсилаємо байти назад
         client.Shutdown(SocketShutdown.Both); //закриваю з'єднання
